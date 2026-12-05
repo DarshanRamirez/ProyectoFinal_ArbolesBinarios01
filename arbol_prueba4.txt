@@ -1,0 +1,11 @@
+['¿Piensas en una serie animada para adultos?',
+ ['¿Tu serie es original de Netflix?',
+  ['¿Tu serie fue cancelada?', 'Inside Job', 'Haunted Hotel'],
+  ['¿Tu serie en sus inicios, estaba hecha con recortes de papel?',
+   'South Park',
+   ['¿Tu serie es de Fox?', 'Bob´s Burgers', 'Rick and Morty']]],
+ ['¿Hay un ser humano como protagonista?',
+  ['¿Tiene un solo personaje principal?',
+   ['¿Está hecha por Toby Fox?', 'Undertale', 'Yandere Simulator'],
+   'Deltarune'],
+  ['¿Tu juego tiene mas de 5 entregas?', 'FNAF', 'Cuphead']]]

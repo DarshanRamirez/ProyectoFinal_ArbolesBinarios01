@@ -1,0 +1,8 @@
+['¿Estas pensando en un animal?',
+ ['¿Maulla?',
+  'Gato',
+  ['¿nada?',
+   ['¿Tiene un nombre que hace referencia a una profesión real?',
+    'pez payaso',
+    'delfin']],
+ ['¿Se usa para jugar?', 'play', 'Compu']]]
